@@ -14,7 +14,7 @@
     <path transform="translate(235.5 19) scale(0.0234)" fill="#EF4444" d="M512 0C512 0 128 304 128 640C128 852 300 1024 512 1024C724 1024 896 852 896 640C896 469 768 320 768 320C768 320 768 512 640 576C640 576 704 256 512 0ZM512 896C406 896 320 810 320 704C320 576 448 512 448 512C448 576 512 640 576 640C640 640 704 576 704 512C704 512 704 704 704 704C704 810 618 896 512 896Z"/>
     <text x="247.5" y="81" fill="#FFFFFF" font-size="28" font-weight="700">0</text>
     <text x="247.5" y="140" fill="#DC2626" font-size="14" font-weight="700">Racha Actual</text>
-    <text x="247.5" y="160" fill="#9CA3AF" font-size="12">1 dic</text>
+    <text x="247.5" y="160" fill="#9CA3AF" font-size="12">2 dic</text>
 
     <text x="412.5" y="79" fill="#FFFFFF" font-size="28" font-weight="700">30</text>
     <text x="412.5" y="115" fill="#E5E7EB" font-size="14">Racha Más Larga</text>
